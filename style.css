@@ -1,3 +1,12 @@
-h1{
-    color: aqua;
+body {
+    background-color: lightblue;
+    text-align: center;
+}
+
+h2 {
+    color: darkblue;
+}
+
+p {
+    font-size: 20px;
 }
