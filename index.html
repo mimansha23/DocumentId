@@ -1,17 +1,173 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="style.css">
-    
+
+    <title>DocuMind AI - Smart Document Assistant</title>
+
+    <!-- CSS Connection -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
 </head>
 
 <body>
-<h2>Hello !</h2>
-    <h2>WELCOME TO MY WEBSITE </h2>
-    <p>this is my paragraph</p>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <i class="fa-solid fa-brain"></i>
+            DocuMind <span>AI</span>
+        </div>
+
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">My Documents</a>
+            <a href="#">About</a>
+        </div>
+
+        <div class="profile">
+            <i class="fa-solid fa-user-circle"></i>
+        </div>
+
+    </nav>
+
+
+    <!-- MAIN CONTAINER -->
+
+    <main class="container">
+
+        <!-- WELCOME SECTION -->
+
+        <section class="welcome">
+
+            <h1>Welcome to DocuMind AI 👋</h1>
+
+            <p>
+                Your intelligent document assistant.
+                Upload, analyze and understand your documents easily.
+            </p>
+
+            <button class="upload-btn"
+            onclick="document.getElementById('fileInput').click()">
+
+                <i class="fa-solid fa-cloud-arrow-up"></i>
+                Upload Document
+
+            </button>
+
+        </section>
+
+
+        <!-- RECENT DOCUMENTS / STORIES -->
+
+        <section class="recent-section">
+
+            <h2>Recent Documents</h2>
+
+            <div class="stories" id="recentFiles">
+
+                <div class="story add-story"
+                onclick="document.getElementById('fileInput').click()">
+
+                    <div class="story-circle add-circle">
+                        <i class="fa-solid fa-plus"></i>
+                    </div>
+
+                    <p>Add New</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- UPLOAD SECTION -->
+
+        <section class="upload-section">
+
+            <h2>Share Your Document</h2>
+
+            <p>Upload your files and let AI understand them.</p>
+
+            <div class="upload-box" id="dropArea">
+
+                <i class="fa-solid fa-cloud-arrow-up upload-icon"></i>
+
+                <h3>Drag and Drop Your Files Here</h3>
+
+                <p>or</p>
+
+                <button class="browse-btn"
+                onclick="document.getElementById('fileInput').click()">
+
+                    Browse Files
+
+                </button>
+
+                <p class="file-info">
+                    Supported: PDF, DOCX, TXT, JPG, PNG
+                </p>
+
+                <input type="file"
+                id="fileInput"
+                accept=".pdf,.docx,.txt,.jpg,.jpeg,.png"
+                multiple
+                hidden>
+
+            </div>
+
+        </section>
+
+
+        <!-- DOCUMENT FEED -->
+
+        <section class="feed-section">
+
+            <h2>Your Documents</h2>
+
+            <div class="document-feed" id="documentFeed">
+
+                <div class="empty-state">
+
+                    <i class="fa-regular fa-folder-open"></i>
+
+                    <h3>No Documents Yet</h3>
+
+                    <p>
+                        Your uploaded documents will appear here.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>© 2026 DocuMind AI | Smart Document Assistant</p>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT CONNECTION -->
+
+    <script src="js/script.js"></script>
 
 </body>
+
 </html>
